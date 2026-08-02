@@ -33,7 +33,7 @@ public class gradosEstados {
 
         // Se lee la temperatura ingresada por el usuario
         System.out.print("Ingrese la temperatura en °C: ");
-        int temperatura = teclado.nextInt();
+        double temperatura = teclado.nextDouble();
 
         // Se determina el estado del agua según la temperatura
         if (temperatura <= 0) {

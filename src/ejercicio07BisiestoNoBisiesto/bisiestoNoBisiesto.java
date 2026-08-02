@@ -14,6 +14,7 @@ import java.util.Scanner;
  * 
  * Ejemplo:
  * Ingrese: 2024 → Resultado: Es bisiesto
+ * Ingrese: 2026 → Resultado: No es bisiesto
  * 
  * @author Cristian Alexis Lucio Narvaéz
  */
