@@ -19,9 +19,9 @@ Forma parte de un portafolio académico y profesional orientado a la práctica d
 | Ejercicio          | Clase                  | Descripción |
 |--------------------|------------------------|-------------|
 | DiasSemana         | `diasSemana.java`      | Muestra el día de la semana según número ingresado (1–7). |
-| MayorDosNumeros    | `mayorDosNumeros.java` | Determina el mayor entre dos números enteros. |
-| MayorTresNumeros   | `mayorTresNumeros.java`| Determina el mayor entre tres números usando condicionales anidados. |
-| MayorCuatroNumeros | `mayorCuatroNumeros.java` | Determina el mayor entre cuatro números con condicionales múltiples. |
+| MayorDeDosNumeros    | `mayorDeDosNumeros.java` | Determina el mayor entre dos números enteros. |
+| MayorDeTresNumeros   | `mayorDeTresNumeros.java`| Determina el mayor entre tres números usando condicionales anidados. |
+| MayorCuatroNumeros | `mayorDeCuatroNumeros.java` | Determina el mayor entre cuatro números con condicionales múltiples. |
 | SignoZodiaco       | `signoZodiaco.java`    | Determina el signo zodiacal según fecha de nacimiento. |
 | GradosEstados      | `gradosEstados.java`   | Determina el estado del agua (sólido, líquido, gaseoso) según temperatura. |
 | BisiestoNoBisiesto | `bisiestoNoBisiesto.java` | Determina si un año es bisiesto o no. |
@@ -43,9 +43,9 @@ Forma parte de un portafolio académico y profesional orientado a la práctica d
 estructurasSeleccionJava/
 ├── src/
 │   ├── ejercicio01DiasSemana/diasSemana.java
-│   ├── ejercicio02MayorDosNumeros/mayorDosNumeros.java
-│   ├── ejercicio03MayorTresNumeros/mayorTresNumeros.java
-│   ├── ejercicio04MayorCuatroNumeros/mayorCuatroNumeros.java
+│   ├── ejercicio02MayorDeDosNumeros/mayorDeDosNumeros.java
+│   ├── ejercicio03MayorDeTresNumeros/mayorDeTresNumeros.java
+│   ├── ejercicio04MayorDeCuatroNumeros/mayorDeCuatroNumeros.java
 │   ├── ejercicio05SignoZodiaco/signoZodiaco.java
 │   ├── ejercicio06GradosEstados/gradosEstados.java
 │   └── ejercicio07BisiestoNoBisiesto/bisiestoNoBisiesto.java

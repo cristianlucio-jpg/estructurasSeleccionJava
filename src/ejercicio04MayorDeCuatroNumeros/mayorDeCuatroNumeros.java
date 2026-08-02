@@ -3,9 +3,9 @@ package ejercicio04;
 import java.util.Scanner;
 
 /**
- * Clase MayorCuatroNumeros.
+ * Clase mayorDeCuatroNumeros.
  * 
- * Objetivo: Determinar el mayor entre cuatro números enteros.
+ * Objetivo: Determinar el mayor entre cuatro números decimales.
  * 
  * Contenido temático:
  * - Condicionales múltiples.
@@ -13,11 +13,11 @@ import java.util.Scanner;
  * - Entrada y salida de datos.
  * 
  * Ejemplo:
- * Ingrese: 3, 12, 7, 9 → Resultado: El mayor es 12
+ * Ingrese: 3,2  12,4  7,5  9,2 → Resultado: El mayor es 12.4
  * 
  * @author Cristian Alexis Lucio Narvaéz
  */
-public class mayorCuatroNumeros {
+public class mayorDeCuatroNumeros {
 
     /**
      * Método principal que ejecuta el programa.
@@ -32,14 +32,17 @@ public class mayorCuatroNumeros {
         Scanner teclado = new Scanner(System.in);
 
         // Se leen los cuatro números ingresados por el usuario
-        System.out.print("Ingrese cuatro números: ");
-        int primerNumero = teclado.nextInt();
-        int segundoNumero = teclado.nextInt();
-        int tercerNumero = teclado.nextInt();
-        int cuartoNumero = teclado.nextInt();
+        System.out.print("Ingrese el primer número decimal(,): ");
+        double primerNumero = teclado.nextDouble();
+        System.out.print("Ingrese el segundo número decimal(,): ");
+        double segundoNumero = teclado.nextDouble();
+        System.out.print("Ingrese el tercer número decimal(,): ");
+        double tercerNumero = teclado.nextDouble();
+        System.out.print("Ingrese el cuarto número decimal(,): ");
+        double cuartoNumero = teclado.nextDouble();
 
         // Se usa una variable auxiliar para almacenar el mayor encontrado
-        int numeroMayor = primerNumero;
+        double numeroMayor = primerNumero;
         if (segundoNumero > numeroMayor) numeroMayor = segundoNumero;
         if (tercerNumero > numeroMayor) numeroMayor = tercerNumero;
         if (cuartoNumero > numeroMayor) numeroMayor = cuartoNumero;
