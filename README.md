@@ -42,7 +42,7 @@ Forma parte de un portafolio académico y profesional orientado a la práctica d
 - Java
 - JDK (Java Development Kit)
 - NetBeans IDE
-- 
+ 
 ## Estructura del proyecto
 ```text
 estructurasSeleccionJava/
