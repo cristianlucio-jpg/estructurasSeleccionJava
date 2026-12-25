@@ -58,6 +58,7 @@ estructurasSeleccionJava/
 ├── LICENSE
 └── README.md
 
-Autor
+## Autor
 Cristian Alexis Lucio Narváez  
-Proyecto académico y portafolio profesional en Java.
+Proyecto académico y portafolio profesional en Java.  
+*Compilación de ejercicios prácticos de lógica; algunos parten de ejemplos o enunciados estándar trabajados en clase.*
