@@ -62,3 +62,6 @@ estructurasSeleccionJava/
 Cristian Alexis Lucio Narváez  
 Proyecto académico y portafolio profesional en Java.  
 *Compilación de ejercicios prácticos de lógica; algunos parten de ejemplos o enunciados estándar trabajados en clase.*
+## Licencia
+Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
+
